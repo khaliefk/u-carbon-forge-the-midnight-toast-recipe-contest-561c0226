@@ -14,9 +14,9 @@ ENTRY = """Midnight Miso-Honey Brown Butter Egg Toast
 1 tsp white miso
 1 tsp honey
 
-1. Toast sourdough 3 min until deep golden and crunchy. Press center with a spoon into a shallow well.
-2. Melt butter in a skillet on medium-low 2 min until foaming, amber and nutty. Crack in egg; cook 2 min, no flipping, until edges are lacy-crisp, whites set, yolk still wobbles.
-3. Stir miso and honey into hot butter 20 sec until glossy, sweet-salty and caramelized. Slide egg onto toast, spoon glaze over, pierce yolk so it floods the well. Eat hot, crackling.
+1. Toast sourdough 3 min until deep golden, crunchy. Press center with a spoon into a shallow well.
+2. Heat butter on medium 90 sec until foam subsides, amber and nutty. Crack in egg; cook 2 min, no flipping, till edges lacy-crisp, whites set, yolk wobbles.
+3. Slide egg onto toast, yolk intact in well. Stir miso and honey into hot butter in pan 20 sec till glossy, sweet-salty, caramelized. Spoon glaze over, pierce yolk to flood the well. Eat hot, crackling.
 """
 
 
